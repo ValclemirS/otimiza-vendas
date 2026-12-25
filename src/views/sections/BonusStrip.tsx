@@ -5,7 +5,7 @@ const BonusStrip: React.FC = () => (
     <div className="wrap row center bonus-strip-in">
       <span className="bs-tag mono">OFERTA DE LANÇAMENTO</span>
       <p>
-        Compre o Pack e <strong>ganhe 2 e-books</strong> (de R$ 134){" "}
+        Compre o Pack e <strong>ganhe 2 e-books + a planilha de inglês</strong>{" "}
         <span className="lime">100% grátis</span>.
       </p>
     </div>

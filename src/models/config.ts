@@ -1,1 +1,1 @@
-export const KIRVANO_URL = "https://pay.kirvano.com/17e63798-1184-46fb-b6c2-62c70a58023b"; // ⬅️ TROQUE AQUI
+export const CHECKOUT_URL = "https://checkout.wiven.com.br/checkout/cmy2f245i07q301pwhkawwbv4?offer=H7LA5QY&code=direct";

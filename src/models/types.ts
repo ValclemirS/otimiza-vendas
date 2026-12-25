@@ -6,19 +6,17 @@ export interface Planilha {
   images: string[];
 }
 
-export interface Ebook {
+export interface Bonus {
   name: string;
+  file: string;
   sub: string;
-  value: string;
   desc: string;
   image: string;
 }
 
 export interface StackItem {
   label: string;
-  value: string;
   bonus?: boolean;
-  incluso?: boolean;
 }
 
 export interface Depoimento {

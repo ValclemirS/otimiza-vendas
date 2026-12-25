@@ -16,7 +16,6 @@ export const CSS = `
 .center-text{text-align:center; max-width:680px; margin:0 auto;}
 a{color:inherit; text-decoration:none;}
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; letter-spacing:-.02em; line-height:1.04; margin:0;}
-s,.total s{color:var(--muted);}
 
 .btn-cta{display:inline-flex; align-items:center; gap:.6em; background:var(--lime); color:var(--dark); font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:1rem; padding:1rem 1.6rem; border-radius:999px; letter-spacing:-.01em; box-shadow:0 0 0 0 rgba(198,242,63,.5); transition:transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease, background .2s; cursor:pointer; line-height:1;}
 .btn-cta:hover{transform:translateY(-2px); background:#d4ff52; box-shadow:0 14px 40px -12px rgba(198,242,63,.7);}
@@ -120,13 +119,12 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
 .card-body p{color:var(--muted); font-size:.93rem; margin:0;}
 
 .bonus{background:var(--bg-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-.ebooks{display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:46px;}
-.ebook{display:flex; gap:22px; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; align-items:center; transition:transform .3s, border-color .3s;}
+.ebooks{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:46px;}
+.ebook{display:flex; flex-direction:column; text-align:center; gap:22px; background:var(--card); border:1px solid var(--line); border-radius:20px; padding:22px; align-items:center; transition:transform .3s, border-color .3s;}
 .ebook:hover{transform:translateY(-4px); border-color:rgba(198,242,63,.32);}
 .ebook-cover{position:relative; width:150px; flex:0 0 150px;}
 .ebook-cover .win{box-shadow:0 20px 40px -22px rgba(0,0,0,.8);}
 .free-flag{position:absolute; top:-10px; right:-10px; background:var(--lime); color:var(--dark); font-weight:700; font-size:.66rem; letter-spacing:.08em; padding:.3rem .55rem; border-radius:8px; transform:rotate(8deg); box-shadow:0 8px 18px -8px rgba(198,242,63,.7);}
-.value-old{font-size:.74rem; color:var(--muted); text-decoration:line-through;}
 .ebook-body h3{font-size:1.22rem; margin:6px 0 2px;}
 .ebook-sub{color:var(--lime); font-size:.84rem; font-weight:600;}
 .ebook-body p{color:var(--muted); font-size:.9rem; margin:10px 0 0;}
@@ -141,7 +139,6 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
 .bonus-pill{font-style:normal; font-size:.6rem; letter-spacing:.1em; background:rgba(198,242,63,.12); color:var(--lime); padding:.2rem .45rem; border-radius:6px; border:1px solid var(--line);}
 .stk-val{color:var(--muted); font-size:.92rem;}
 .stk-val.free{color:var(--lime);}
-.total{margin-top:18px; font-size:.95rem; color:var(--muted);}
 
 .price-card{background:linear-gradient(180deg,#151c11,#0e120c); border:1px solid rgba(198,242,63,.28); border-radius:24px; padding:34px 30px; text-align:center; box-shadow:0 40px 90px -40px rgba(198,242,63,.3); position:relative;}
 .pc-tag{position:absolute; top:-13px; left:50%; transform:translateX(-50%); background:var(--lime); color:var(--dark); font-size:.66rem; letter-spacing:.12em; font-weight:700; padding:.4rem .9rem; border-radius:999px; white-space:nowrap;}
@@ -149,8 +146,7 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
 .pc-now{display:flex; align-items:flex-start; justify-content:center; gap:6px; line-height:1;}
 .pc-now .cur{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:1.6rem; margin-top:10px;}
 .pc-now .big{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; font-size:5rem; color:var(--lime); letter-spacing:-.03em;}
-.pc-inst{color:var(--ink); font-size:.9rem; margin:6px 0 2px;}
-.pc-pix{color:var(--muted); font-size:.82rem; margin:0 0 22px;}
+.pc-terms{color:var(--ink); font-size:.86rem; margin:10px 0 22px;}
 .pc-btn{margin-bottom:18px;}
 .pc-perks{list-style:none; padding:0; margin:0 0 18px; text-align:left; display:grid; gap:9px; font-size:.86rem; color:#cdd6c4;}
 .pc-pay{color:var(--muted); font-size:.72rem; border-top:1px solid var(--line); padding-top:16px;}
@@ -193,7 +189,6 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
 
 .cta-bar{position:fixed; bottom:0; left:0; right:0; z-index:50; display:none; align-items:center; justify-content:space-between; gap:14px; padding:12px 18px; background:rgba(10,13,11,.92); backdrop-filter:blur(14px); border-top:1px solid var(--line);}
 .bar-price{display:flex; flex-direction:column; line-height:1.1;}
-.bp-old{font-size:.7rem; color:var(--muted); text-decoration:line-through;}
 .bp-now{font-size:1.3rem; font-weight:700; color:var(--lime);}
 .bar-btn{padding:.85rem 1.3rem; font-size:.92rem;}
 
@@ -216,6 +211,7 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
   .cards{grid-template-columns:repeat(2,1fr);}
   .reviews-grid{grid-template-columns:1fr;}
   .ebooks{grid-template-columns:1fr;}
+  .ebook{flex-direction:row; text-align:left;}
 }
 @media (max-width:620px){
   .nav{display:none;}
