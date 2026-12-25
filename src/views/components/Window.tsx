@@ -1,7 +1,7 @@
 import React from "react";
 
 interface WindowProps {
-  item: { name: string; images?: string[]; image?: string };
+  item: { name: string; file?: string; images?: string[]; image?: string };
   ratio?: string;
   onImageClick?: () => void;
 }
@@ -14,7 +14,7 @@ const Window: React.FC<WindowProps> = ({ item, ratio = "95%", onImageClick }) =>
     <div className="win">
       <div className="win-bar">
         <span className="dot" /><span className="dot" /><span className="dot lime-dot" />
-        <span className="win-title mono">{item.name}.xlsx</span>
+        <span className="win-title mono">{item.file ?? `${item.name}.xlsx`}</span>
       </div>
       <div className="win-body" style={{ paddingTop: ratio }}>
         {firstImage ? (

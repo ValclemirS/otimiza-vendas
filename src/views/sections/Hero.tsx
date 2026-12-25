@@ -28,7 +28,7 @@ const Hero: React.FC = () => (
         </div>
 
         <div className="gift fade" style={{ animationDelay: ".36s" }}>
-          🎁 Comprando hoje você leva <strong>2 e-books exclusivos</strong> de graça
+          🎁 Comprando hoje você leva <strong>2 e-books + 1 planilha de inglês</strong> de graça
         </div>
 
         <div className="trust fade" style={{ animationDelay: ".44s" }}>

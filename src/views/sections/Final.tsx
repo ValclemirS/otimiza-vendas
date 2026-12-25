@@ -11,11 +11,11 @@ const Final: React.FC = () => (
         Comece a controlar seu negócio <span className="lime">hoje</span>.
       </h2>
       <p className="final-lead">
-        7 planilhas + 2 e-books grátis por <strong>R$ {PRICE.now}</strong>.
+        7 planilhas + 3 bônus grátis por <strong>R$ {PRICE.now}</strong>.
         Acesso imediato e 7 dias de garantia.
       </p>
       <CTA>QUERO MEU PACK AGORA</CTA>
-      <p className="cta-sub mono">🎁 Bônus de 2 e-books incluso · oferta por tempo limitado</p>
+      <p className="cta-sub mono">🎁 2 e-books + planilha de inglês inclusos · oferta por tempo limitado</p>
     </div>
   </section>
 );
