@@ -40,10 +40,10 @@ const Hero: React.FC = () => (
 
       <div className="hero-art fade" style={{ animationDelay: ".3s" }}>
         <div className="float">
-          <Window item={PLANILHAS[2]} ratio="68%" />
+          <Window item={PLANILHAS[2]} ratio="68%" eager />
         </div>
         <div className="float-2 stack-2">
-          <Window item={PLANILHAS[5]} ratio="62%" />
+          <Window item={PLANILHAS[5]} ratio="62%" eager />
         </div>
         <div className="hero-badge mono">+7 planilhas</div>
       </div>

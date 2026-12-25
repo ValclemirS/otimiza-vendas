@@ -21,6 +21,7 @@ const Pack: React.FC<PackProps> = ({ onImageClick }) => (
         <article key={p.id} className="card reveal" style={{ transitionDelay: `${(i % 3) * 70}ms` }}>
           <Window
             item={p}
+            ratio="67%"
             onImageClick={p.images.length > 0 ? () => onImageClick(p.images, 0) : undefined}
           />
           <div className="card-body">

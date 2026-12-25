@@ -4,9 +4,10 @@ interface WindowProps {
   item: { name: string; file?: string; images?: string[]; image?: string };
   ratio?: string;
   onImageClick?: () => void;
+  eager?: boolean;
 }
 
-const Window: React.FC<WindowProps> = ({ item, ratio = "95%", onImageClick }) => {
+const Window: React.FC<WindowProps> = ({ item, ratio = "95%", onImageClick, eager = false }) => {
   const firstImage = item.images?.[0] ?? item.image ?? "";
   const hasGallery = (item.images?.length ?? 0) > 1;
 
@@ -19,7 +20,7 @@ const Window: React.FC<WindowProps> = ({ item, ratio = "95%", onImageClick }) =>
       <div className="win-body" style={{ paddingTop: ratio }}>
         {firstImage ? (
           <div className={`win-img-wrap${onImageClick ? " win-img-clickable" : ""}`} onClick={onImageClick}>
-            <img src={firstImage} alt={item.name} className="win-img" />
+            <img src={firstImage} alt={item.name} className="win-img" loading={eager ? "eager" : "lazy"} decoding="async" />
             {hasGallery && (
               <span className="win-gallery-badge mono">+{item.images!.length - 1} fotos</span>
             )}

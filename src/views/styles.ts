@@ -11,7 +11,7 @@ export const CSS = `
 .font-display{font-family:'Bricolage Grotesque',sans-serif;}
 .mono{font-family:'JetBrains Mono',monospace;}
 .lime{color:var(--lime);}
-.wrap{width:100%; max-width:1140px; margin:0 auto; padding:0 24px;}
+.wrap{width:100%; max-width:1140px; margin:0 auto; padding-inline:24px;}
 .row{display:flex;} .between{justify-content:space-between;} .center{align-items:center;}
 .center-text{text-align:center; max-width:680px; margin:0 auto;}
 a{color:inherit; text-decoration:none;}
@@ -60,7 +60,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; letter-s
 .lime-dot{background:var(--lime);}
 .win-title{margin-left:10px; font-size:.7rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
 .win-body{position:relative; width:100%;}
-.win-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+.win-img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:top left;}
 .win-img-wrap{position:absolute; inset:0; overflow:hidden;}
 .win-img-wrap .win-img{position:absolute; inset:0;}
 .win-img-clickable{cursor:zoom-in;}
@@ -89,7 +89,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif; font-weight:800; letter-s
 .slot-hint{margin-top:8px; font-size:.66rem; color:rgba(198,242,63,.5); border:1px solid var(--line); display:inline-block; padding:.2rem .5rem; border-radius:6px;}
 
 .bonus-strip{background:var(--lime); color:var(--dark); margin-top:8px;}
-.bonus-strip-in{gap:18px; padding:16px 0; flex-wrap:wrap; justify-content:center; text-align:center;}
+.bonus-strip-in{gap:18px; padding-block:16px; flex-wrap:wrap; justify-content:center; text-align:center;}
 .bonus-strip p{font-weight:600; font-size:1.02rem; margin:0;}
 .bonus-strip .lime{color:var(--dark); text-decoration:underline; text-underline-offset:3px;}
 .bs-tag{background:var(--dark); color:var(--lime); font-size:.7rem; letter-spacing:.12em; padding:.35rem .65rem; border-radius:999px;}
@@ -225,5 +225,13 @@ h2{font-size:clamp(1.9rem,4vw,2.7rem);}
   .trust{gap:14px; font-size:.8rem;}
   .cta-bar{display:flex;}
   .header .btn-sm{display:none;}
+  .lightbox-overlay{padding:16px;}
+  .lightbox-inner{width:100%; justify-content:center;}
+  .lightbox-img{max-width:100%; max-height:64vh;}
+  .lightbox-nav{position:absolute; top:50%; transform:translateY(-50%); background:rgba(0,0,0,.6);}
+  .lightbox-prev{left:4px;}
+  .lightbox-next{right:4px;}
+  .lightbox-thumb{width:44px; height:36px;}
+  .lightbox-thumbs{max-width:100%;}
 }
 `;
